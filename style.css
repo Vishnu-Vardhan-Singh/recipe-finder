@@ -1,0 +1,300 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    display: grid;
+    color: #490000;
+    position: relative;
+    inset: 0px;
+    background-image: url(https://images.pexels.com/photos/1883386/pexels-photo-1883386.jpeg?_gl=1*1q0mdzz*_ga*MTAxOTk1NTM1Mi4xNzQ5ODgzMjU3*_ga_8JE65Q40S6*czE3NTQ4NTM5NDckbzMkZzEkdDE3NTQ4NTU2NTUkajYwJGwwJGgw);
+    /* background-size: cover; */
+    backdrop-filter: blur(50px);
+    height: 100vh;
+    width: 100vw;
+    
+}
+
+.dark {
+    font-family: 'Roboto', sans-serif;
+    display: grid;
+    width: 100vw;
+    height: 100vh;
+    color: rgb(255, 244, 40);
+    background-color: rgb(0, 0, 0);
+    position: relative;
+    isolation: isolate;
+    background-image: none;
+    backdrop-filter: blur(50px);
+}
+
+.theme{
+    width: fit-content;
+    position: fixed;
+    right:10px;
+    top: 2px;
+    isolation: isolate;
+    z-index: 10;
+}
+.theme-position{
+    position: relative;
+    width: 30px;
+    height: 30px;
+}
+.theme-dark{
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    cursor: pointer ;
+    position: absolute;
+    top: 0px;
+    opacity: 1;
+}
+.theme-dark-active{
+    display: none;
+}
+.theme-light{
+
+    display: none;
+    padding-top: 5px;
+    width: 30px;
+    height: 30px;
+    cursor: pointer ;
+     position: absolute;
+    top: 0px;
+}
+.theme-light-active{
+    display: inline-block;
+}
+
+
+header {
+    justify-self: center;
+    width: 80vw;
+    margin-top: 1rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-content: center;
+
+}
+header>p{
+    font-size: 0.8rem;
+    font-weight: 900;
+}
+
+nav {
+    justify-self: center;
+    width: 80%;
+    text-align: center;
+    margin-top: 1rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 25px);
+    column-gap: 10px;
+    row-gap: 2px;
+    justify-content: center;
+}
+
+.letter-box{
+    color: rgb(255, 255, 255);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30px, 1fr));
+    background-color: rgba(4, 0, 255, 0.385);
+    /* border: #000000 1px solid; */
+    justify-content: center;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 0px 0px 6px 2px rgba(108, 108, 108, 0.50);
+    padding-block: 10px;;
+    transform: translateY(0px);
+    scale: 0.90;
+    transition: transform ease 500ms;
+}
+.letter-box-dark{
+    background-color: rgb(124, 0, 0);
+}
+.letter-box:hover{
+    transform:translateY(-6px);;
+}
+
+main {
+    margin-block: 2rem;
+    justify-self: center;
+    width: 90%;
+    height: 70vh;
+    /* Consider using min-height if content can be taller */
+    display: flex;
+    /* border: solid 1px black; */
+    justify-content: start;
+    align-items: center;
+    /* Vertically center the children */
+    overflow-x: auto;
+}
+
+main::-webkit-scrollbar {
+    height: 10px;
+    /* Define the height of the horizontal scrollbar */
+}
+
+main::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+main::-webkit-scrollbar-thumb {
+    background-color: rgb(216, 209, 0);
+    /* Using a hex code for pink */
+    border-radius: 5px;
+    /* Gives the scrollbar thumb rounded corners */
+}
+
+.main_child {
+    margin: 1%;
+    margin-bottom: 0;
+    box-shadow: 0px 0px 3px 2px rgba(0, 0, 0, 0.23) inset;
+    height: 430px;
+    width: 300px;
+    flex-shrink: 0;
+    /* Prevent items from shrinking */
+    display: grid;
+    grid-template-rows: 60% min-content min-content min-content min-content;
+    /* Define explicit rows */
+    text-align: center;
+    align-items: center;
+    /* Vertically center content in the last row */
+    border-radius: 25px;
+}
+
+.main_child-dark {
+    margin: 1%;
+    margin-bottom: 0;
+    box-shadow: 0px 0px 3px 2px rgba(255, 255, 255, 1) inset;
+    height: 430px;
+    width: 300px;
+    flex-shrink: 0;
+    /* Prevent items from shrinking */
+    display: grid;
+    grid-template-rows: 60% min-content min-content min-content min-content;
+    /* Define explicit rows */
+    text-align: center;
+    align-items: center;
+    /* Vertically center content in the last row */
+    border-radius: 25px;
+}
+.main_child>img {
+    width: 100%;
+    height: 100%;
+    /* Fill the 60% track defined in the parent */
+    object-fit: cover;
+    /* Prevents image from stretching or squashing */
+    justify-self: center;
+    /* margin-top: 1rem; */
+    border-radius: 25px;
+    box-shadow: 0px 0px 10px 3px rgba(0, 0, 0, 0.71);
+    margin-bottom: 1rem;
+}
+
+
+.main_child>h3 {
+    width: 90%;
+    justify-self: center;
+    margin-top: .5rem;
+}
+
+.main_child>h4 {
+    justify-self: center;
+    margin-top: .5rem;
+}
+
+
+.main_child>.link{
+    cursor: pointer;
+    color: rgb(0, 8, 255);
+    text-decoration: underline;
+}
+.main_child>.link-dark{
+    cursor: pointer;
+    color: rgb(244, 146, 146);
+    text-decoration: underline;
+}
+
+.main_child>.link.dark {
+    cursor: pointer;
+    color: rgb(255, 0, 0);
+    text-decoration: underline;
+}
+
+.popup-close {
+
+    display: block;
+    width: 80vw;
+    height: 80vh;
+    border: black 1px solid;
+    position: fixed;
+    inset: 0px;
+    margin: auto;
+    scale: 0;
+    transition: scale 1ms ease-out;
+    overflow-y: scroll;
+    background-color: rgb(231, 0, 115);
+    backdrop-filter: blur(50px);
+    isolation: isolate;
+    font-weight: 900;
+}
+.popup-close::-webkit-scrollbar{
+    width: 10px;
+}
+.popup-close::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.popup-close::-webkit-scrollbar-thumb {
+    background-color: rgb(216, 209, 0);
+    /* Using a hex code for pink */
+    border-radius: 5px;
+    /* Gives the scrollbar thumb rounded corners */
+}
+
+.popup-open {
+    display: block;
+    width: 80vw;
+    height: 80vh;
+    border: black 1px solid;
+    position: fixed;
+    inset: 0px;
+    margin: auto;
+    scale: 1;
+    transition: scale 100ms ease-out;
+    isolation: isolate;
+
+}
+
+svg.cancel  {
+    display: block;
+    width: 20px;
+    height: 20px;
+    fill: #000000;
+    position: relative;
+    cursor: pointer;
+    margin-inline: auto;
+    margin-block: 5px;
+    isolation: isolate;
+}
+
+.popup-close>#ingredients {
+    margin-top: 30px;
+}
+
+.popup-close>#instructions {
+    margin-top: 30px;
+    margin-inline: 10%;
+
+}
+
+#instructions p {
+    text-align: left;
+}
